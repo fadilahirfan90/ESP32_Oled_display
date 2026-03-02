@@ -11,7 +11,7 @@ Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 
 #define FRAME_WIDTH 128
 #define FRAME_HEIGHT 64
-#define FRAME_DELAY 70 // Bisa diubah sesuai kebutuhan
+#define FRAME_DELAY 70
 
 const byte PROGMEM frames[][FRAME_WIDTH * FRAME_HEIGHT / 8] = {
 // 'frame_000_delay-0', 128x64px
